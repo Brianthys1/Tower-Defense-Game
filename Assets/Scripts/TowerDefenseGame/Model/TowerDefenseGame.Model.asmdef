@@ -1,0 +1,17 @@
+{
+    "name": "TowerDefenseGame.Model",
+    "rootNamespace": "",
+    "references": [
+        "GUID:3bf5ea65e78fd5547a427161928c25be",
+        "GUID:b205e2ff76ba7e54b9c77e2cea7782da"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

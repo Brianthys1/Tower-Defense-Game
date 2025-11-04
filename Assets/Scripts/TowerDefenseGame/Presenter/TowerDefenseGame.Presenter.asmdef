@@ -1,0 +1,21 @@
+{
+    "name": "TowerDefenseGame.Presenter",
+    "rootNamespace": "",
+    "references": [
+        "GUID:0712a5687cd37a34f8f93587eeafe62c",
+        "GUID:e8e097671da4e30428518f8fb6b5b694",
+        "GUID:3bf5ea65e78fd5547a427161928c25be",
+        "GUID:b205e2ff76ba7e54b9c77e2cea7782da",
+        "GUID:5aa84485988abfe4b8f4981b7e842ee1",
+        "GUID:5edb9b639b974d24e9284986c0a7918f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
